@@ -1,0 +1,14 @@
+{
+	"name": "{{name}}",
+	"version": "0.0.1",
+	"main": "index.js",
+	"scripts": {
+		"install": "node-gyp rebuild --loglevel=error",
+		"dev": "npm run install && node index.js"
+	},
+	"type": "module",
+	"gypfile": true,
+	"dependencies": {
+		"node-gyp": "latest"
+	}
+}
