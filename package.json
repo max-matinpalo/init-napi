@@ -1,7 +1,7 @@
 {
 	"name": "init-napi",
 	"description": "Create a minimal Node-API native addon in C",
-	"version": "0.0.1",
+	"version": "0.0.2",
 	"author": "Max Matinpalo",
 	"type": "module",
 	"bin": {
